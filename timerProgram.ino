@@ -7,7 +7,7 @@ int pwrButtonState = 0;
 bool isAlarming = false;
 
 unsigned long timer = 0; //10,000 ms or 10 s
-unsigned long snooze = 10000; //5,000 ms or 5 s
+unsigned long snooze = 5000; //5,000 ms or 5 s
 
 
 void setup() {
